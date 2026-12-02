@@ -2,7 +2,7 @@
 
 Sistem pencarian lowongan pekerjaan dengan tiga model: **Boolean Retrieval**, **Vector Space Model (TF-IDF + Cosine Similarity)**, dan **BM25** (eksperimen tambahan).
 
-**Kelompok 3**
+**Kelompok 2**
 1. Dini Antika (2310511027)
 2. Chintiya Naqa Husniyyah (2310511007)
 3. Kalyca Nazhifa Salwa (2310511014)
