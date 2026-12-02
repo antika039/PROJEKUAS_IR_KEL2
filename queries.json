@@ -1,0 +1,42 @@
+{
+  "Q1": {
+    "nl": "python developer",
+    "bool": "python AND developer"
+  },
+  "Q2": {
+    "nl": "data analyst sql",
+    "bool": "data AND analyst AND sql"
+  },
+  "Q3": {
+    "nl": "machine learning engineer",
+    "bool": "machine AND learning"
+  },
+  "Q4": {
+    "nl": "front end developer javascript",
+    "bool": "(frontend OR (front AND end)) AND javascript"
+  },
+  "Q5": {
+    "nl": "backend developer java",
+    "bool": "backend AND java"
+  },
+  "Q6": {
+    "nl": "software tester quality assurance",
+    "bool": "(tester OR test) AND (software OR quality)"
+  },
+  "Q7": {
+    "nl": "network engineer",
+    "bool": "network AND engineer"
+  },
+  "Q8": {
+    "nl": "penetration tester security",
+    "bool": "penetration OR (security AND tester)"
+  },
+  "Q9": {
+    "nl": "business analyst",
+    "bool": "business AND analyst"
+  },
+  "Q10": {
+    "nl": "accounts executive",
+    "bool": "account AND executive"
+  }
+}
